@@ -1,0 +1,2 @@
+SELECT avg(sales) AS AVERAGE_ORDER_VALUE
+FROM sales;

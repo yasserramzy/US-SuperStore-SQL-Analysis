@@ -1,48 +1,54 @@
-# Superstore SQL Analysis
+# 📊 Retail Sales Analysis Using SQL
 
-## Project Overview
-In this project we are going to analyze the Superstore dataset to gain insights into sales, revenue, profit, and customer behavior using SQL queries. The goal is to demonstrate SQL skills in aggregating, grouping, and summarizing data, as well as presenting actionable insights.
+## 📌 Objective
 
-## Dataset
-- File: `data/Superstore.csv`  
-- Source: Publicly available Superstore dataset (retail sales data)  
-- Contains fields like `Order ID`, `Order Date`, `Customer Name`, `Segment`, `Region`, `Category`, `Sub-Category`, `Sales`, `Profit`, etc.
+Analyze retail sales data to uncover key insights related to revenue, profitability, customer behavior, and regional performance.
 
-## Folder Structure
+---
 
-## Queries and Analysis
-The project contains 12 SQL queries, each focusing on a specific business question:
+## 📂 Dataset
 
-1. **Total Revenue** – Calculates overall revenue from all sales.
-2. **Revenue by Category** – Aggregates revenue for each product category.
-3. **Revenue by Region** – Shows revenue distribution across regions.
-4. **Top Customers** – Lists the top 10 customers by total spending.
-5. **Revenue by Segment** – Compares revenue across different customer segments.
-6. **Average Order Value** – Finds the average order amount per customer.
-7. **Orders by Category** – Counts the number of orders per product category.
-8. **Monthly Revenue** – Aggregates revenue per month to identify trends.
-9. **Profit by Category** – Calculates total profit by product category.
-10. **Profit by Region** – Calculates total profit by region.
-11. **Top Products** – Lists best-selling products by revenue.
-12. **Orders by Segment** – Counts orders grouped by customer segment.
+The dataset contains transactional sales data including:
 
-## Key Insights
-- **Top Segment:** The Consumer segment generates the highest revenue.  
-- **Category Performance:** Office Supplies has the most orders, while Technology has higher revenue per order.  
-- **Monthly Trends:** Revenue peaks in December across multiple years.  
-- **Top Customers:** Sean Miller and Tamara Chand are the highest-spending customers.  
-- **Regional Revenue:** West region has the highest total sales, while South has the lowest.  
+* Orders
+* Customers
+* Products
+* Sales
+* Profit
+* Discounts
 
-*(Insights are based on query results and images in the `images/` folder.)*
+---
 
-## How to Use
-1. Open **DB Browser for SQLite** or any SQL client.  
-2. Import `data/Superstore.csv` into a new SQLite database.  
-3. Open queries from the `queries/` folder and execute them in order.  
-4. Review the output tables and visualizations in the `images/` folder.
+## 🛠️ Tools Used
 
-## Skills Demonstrated
-- SQL SELECT statements, GROUP BY, SUM, AVG, COUNT  
-- Ordering and limiting results  
-- Data aggregation and business insights  
-- Professional project organization for GitHub portfolio
+* SQL (SQLite)
+
+---
+
+## ❓ Business Questions
+
+* Which regions generate the highest revenue?
+* Which products are the most profitable?
+* Who are the top customers by sales?
+* How do sales and profit change over time?
+
+---
+
+## 📈 Key Insights
+
+*(You will fill this after reviewing your queries)*
+
+* Insight 1:
+* Insight 2:
+* Insight 3:
+
+---
+
+## 💡 Recommendations
+
+*(You will fill this later)*
+
+* Recommendation 1:
+* Recommendation 2:
+
+---

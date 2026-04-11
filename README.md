@@ -1,9 +1,5 @@
 # 📊 Retail Sales Analysis Using SQL
 
-## 🔍 Project Overview
-
-This project analyzes the US Superstore dataset using SQL to uncover key insights related to sales performance, profitability, and customer behavior. The goal is to support data-driven decision-making by identifying trends, risks, and growth opportunities.
-
 ## 📊 Project Summary:
 
 📊 US Superstore SQL Analysis
@@ -17,6 +13,10 @@ This project analyzes the US Superstore dataset using SQL to uncover key insight
 - Technology is the most profitable category
 - A small group of customers drives a large share of revenue
 - Some high-sales products are actually loss-making due to discounts
+  
+## 🔍 Project Overview
+
+This project analyzes the US Superstore dataset using SQL to uncover key insights related to sales performance, profitability, and customer behavior. The goal is to support data-driven decision-making by identifying trends, risks, and growth opportunities.
 
 ## 📁 Project Structure
 
@@ -47,7 +47,7 @@ The dataset contains transactional sales data including:
 
 ## 🛠️ Tools Used
 
-* SQL (SQLite)
+* SQL (MYSQL)
 
 ## ❓ Business Questions
 
@@ -71,11 +71,11 @@ This query was used to identify the top-performing region based on total sales.
 - The **West region** generates the highest total sales with approximately **713,471** in revenue.
 - The **Technology category** is the most profitable, contributing around **145,387** in total profit.
 - A small group of customers drives a significant portion of revenue:
-Sean Miller: **25,043** in total sales
-Tamara Chand: **19,018** in total sales
+Sean Miller -> **25,043** in total sales
+Tamara Chand -> **19,018** in total sales
 - Certain products generate high sales but result in losses due to high costs or discounts:
-Cubify CubeX 3D Printer: **11,099** sales with **-8,880** profit
-Lexmark MX611dhe Printer: **16,830** sales with **-4,590** profit
+Cubify CubeX 3D Printer -> **11,099** sales with **-8,880** profit
+Lexmark MX611dhe Printer -> **16,830** sales with **-4,590** profit
 
 ## 💡 Business Recommendations
 
@@ -87,6 +87,7 @@ Lexmark MX611dhe Printer: **16,830** sales with **-4,590** profit
 ## 📈 Project Impact
 
 This analysis highlights key areas where the business can improve profitability and optimize its strategy. By addressing discount inefficiencies and focusing on high-performing regions and customers, the company can make more informed, data-driven decisions.
+These insights can help the business reduce profit leakage, optimize pricing strategies, and focus on high-value customers and regions.
 
 ## 🚀 Conclusion
 
